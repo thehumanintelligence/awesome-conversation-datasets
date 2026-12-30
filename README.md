@@ -1,6 +1,6 @@
 # Awesome Conversation Datasets
 
-A list of 69 conversation datasets (text and audio) for training, fine-tuning and testing chatbots and voice agents, each checked against its own source on 2026-12-30.
+A list of 70 conversation datasets (text and audio) for training, fine-tuning and testing chatbots and voice agents, each checked against its own source on 2026-12-30.
 
 For each one: how big it is, which languages, whether real people are talking or a model wrote it, whether you can use it commercially, and whether you can download it today.
 
@@ -87,6 +87,7 @@ Both sides are available while they overlap, or the set is built to test that. C
 | [otoSpeech full-duplex 280h](https://huggingface.co/datasets/otoearth/otoSpeech-full-duplex-280h) | about 280 hours | English | audio | two people talking, one channel per speaker | CC BY 4.0 | yes | form | 2026-12-04 | The publisher also sells a larger set. |
 | [Seamless Interaction](https://huggingface.co/datasets/facebook/seamless-interaction) | over 4,000 hours, 4,000+ participants | not stated | audio + video | people recorded face to face, natural and improvised sessions | CC BY-NC 4.0 | no | open | 2025-07-14 |  |
 | [Full-Duplex-Bench (test set)](https://github.com/DanielLin94144/Full-Duplex-Bench) | not stated | English (not stated in README) | audio | benchmark mixing recorded and synthetic speech | CC BY-NC 4.0; CANDOR clips follow the CANDOR licence | no | open | 2026-11-21 | For testing a voice model, not for training. CANDOR subsets need a form. |
+| [AICC Bench](https://huggingface.co/datasets/sungguk/aicc-bench) | 10,332 scripted calls (42.94 hours) | English | audio + text | scripted calls with synthetic caller voices | AICC Bench Non-Commercial Research License 1.0 + No Claude Exclusion | no | open | 2026-12-21 | Caller audio and timing schedules for testing full-duplex assistants. Some answer fields require separate source material. |
 
 ## Emotions and empathy
 
